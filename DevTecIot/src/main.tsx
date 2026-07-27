@@ -4,7 +4,7 @@ import "./index.css";
 import App from "./App.tsx";
 import WebSocketProvider from "./context/WebSocket.tsx";
 import { ToastContainer } from "react-toastify";
-import { AuthProvider } from "./context/AlthContext.tsx";
+import { AuthProvider } from "./context/AuthProvider.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

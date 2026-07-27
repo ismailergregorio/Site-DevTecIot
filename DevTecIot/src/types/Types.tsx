@@ -84,10 +84,14 @@ export interface UserToken {
   telefone: string;
   role: string;
 }
+export type DadosLogin = {
+  token: string;
+  refrashToken: string;
+};
 
 export interface AuthContextType {
   user: User | null;
-  login: (token: string) => void;
+  login: (data: DadosLogin) => void;
   logout: () => void;
   authenticated: boolean;
 }

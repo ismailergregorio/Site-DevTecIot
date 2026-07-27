@@ -206,7 +206,7 @@ export default function ModalConfigWidgets({
       setControleModal(false);
     } catch (e:any) {
       toast.error(`Erro ao Deletar Widget ${e.response?.data.mensagem} ${e.status}`);
-      console.error(error);
+      console.error(e.response?.data.mensagem,e.status);
     }
   }
 

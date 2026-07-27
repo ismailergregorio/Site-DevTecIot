@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import Modal from "../../components/Modal/modal";
 import api from "../../Services/Api";
-import type { DashboardResponse } from "../../types/Types";
+import type { Dashboard } from "../../types/Types";
 import { toast } from "react-toastify";
 
 export default function ConfiguracaoDashbord() {
@@ -10,7 +10,7 @@ export default function ConfiguracaoDashbord() {
   const [nomeDashbord, setNomeDashbord] = useState<string>("");
   const [descricaoDashbord, setDescricaoDashbord] = useState<string>("");
 
-  const [dashbords, setDashbords] = useState<DashboardResponse[]>([]);
+  const [dashbords, setDashbords] = useState<Dashboard[]>([]);
   const [editarDashbordId, setEditarDashbordId] = useState<number | null>(null);
 
   function handleAdicionarDashbord() {

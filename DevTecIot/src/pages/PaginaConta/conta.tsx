@@ -1,12 +1,13 @@
-import { useEffect, useState } from "react";
+import {useState } from "react";
 import CardUsuarioPrincipal from "../../components/CardUser/CardUsuarioPrincipal";
 import FormAdicionarUsuario from "../../components/FormAdicionarUsuario/FormAdicionarUser";
 import Layout from "../../components/Layout/Layout";
 import TabelaUsuarios from "../../components/TabelaUsuario/TabelaUser";
-import { useAuth } from "../../context/AlthContext";
+import { useAuth } from "../../context/useAurh";
+
 
 export default function Conta() {
-  const { user } = useAuth<User>();
+  const { user } = useAuth();
 
   const [update, setUpdate] = useState<boolean>(false);
 

@@ -1,27 +1,14 @@
 import { jwtDecode } from "jwt-decode";
 import type { ReactNode } from "react";
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useState,
-} from "react";
+import { useEffect, useState } from "react";
 
-import type { User, UserToken } from "../types/Types";
-type dados = {
-  token:string,
-  refrashToken:string
-}
-
-interface AuthContextType {
-  user: User | null;
-  login: (data: dados) => void;
-  logout: () => void;
-  authenticated: boolean;
-}
-
-export const AuthContext = createContext<AuthContextType | undefined>(undefined);
-
+import type {
+  AuthContextType,
+  DadosLogin,
+  User,
+  UserToken,
+} from "../types/Types";
+import { AuthContext } from "./AuthContext";
 interface AuthProviderProps {
   children: ReactNode;
 }
@@ -60,10 +47,8 @@ export function AuthProvider({ children }: AuthProviderProps) {
     }
   }, []);
 
-
-
-  function login(data:dados) {
-    console.log(data)
+  function login(data: DadosLogin) {
+    console.log(data);
     try {
       localStorage.setItem("token", data.token);
       localStorage.setItem("refrashToken", data.refrashToken);
@@ -94,16 +79,4 @@ export function AuthProvider({ children }: AuthProviderProps) {
       {!loading && children}
     </AuthContext.Provider>
   );
-}
-
-
-export function useAuth(): AuthContextType {
-  const context = useContext(AuthContext);
-
-  if (!context) {
-    throw new Error("useAuth deve ser usado dentro de AuthProvider");
-    
-  }
-
-  return context;
 }

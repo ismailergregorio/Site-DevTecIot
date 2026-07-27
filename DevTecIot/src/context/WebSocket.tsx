@@ -1,10 +1,10 @@
-import { createContext, useState, useEffect, use } from "react";
+import { createContext, useState, useEffect,} from "react";
 import SockJS from "sockjs-client";
 import { Client } from "@stomp/stompjs";
 import { EnviarMesagen } from "../model/EnviarMesagen";
-import type { Mensagem, User, WebSocketContextType } from "../types/Types";
-import { useAuth } from "./AlthContext";
-import { apiURL, wsURL } from "../utils/hosts";
+import type { Mensagem, WebSocketContextType } from "../types/Types";
+import { wsURL } from "../utils/hosts";
+import { useAuth } from "./useAurh";
 
 export const WebSocketContext = createContext<WebSocketContextType | null>(
   null,
@@ -16,7 +16,7 @@ function WebSocketProvider({ children }: { children: React.ReactNode }) {
   const [conectado, setConectado] = useState<boolean>(false);
   const [mqttConectado, setMqttConectado] = useState<boolean>(false);
   const token = localStorage.getItem("token");
-  const { user } = useAuth<User>();
+  const { user } = useAuth();
 
   useEffect(() => {
     if (user?.token) {

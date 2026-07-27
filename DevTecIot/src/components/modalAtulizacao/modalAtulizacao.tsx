@@ -35,7 +35,7 @@ export default function ModalAtualizacao({
       setListaArquivos(resposta.data);
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     } catch (error: any) {
-      toast.error(`Erro na busca dos arquivos: ${e.response?.data.mensagem} ${e.status}`);
+      toast.error(`Erro na busca dos arquivos: ${error.response?.data.mensagem} ${error.status}`);
     }
   }
 

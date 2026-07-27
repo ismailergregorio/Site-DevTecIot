@@ -3,8 +3,8 @@ import "./css-Login.css";
 import api from "../../Services/Api";
 import { toast } from "react-toastify";
 import { useState } from "react";
-import { useAuth } from "../../context/AlthContext";
 import { useNavigate } from "react-router-dom";
+import { useAuth } from "../../context/useAurh";
 
 
 export default function Login() {

@@ -1,6 +1,6 @@
 import { Navigate } from "react-router-dom";
-import { useAuth } from "../context/AlthContext";
 import type { ReactNode } from "react";
+import { useAuth } from "../context/useAurh";
 
 interface PrivateRouterProps {
     children: ReactNode;

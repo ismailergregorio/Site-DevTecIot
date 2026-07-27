@@ -1,4 +1,3 @@
-import axios from "axios";
 import "./css-TabelaAtulizacoes.css";
 import { toast } from "react-toastify";
 import api from "../../Services/Api";
@@ -37,8 +36,8 @@ export default function TabelaAtulizacoes({
 
       link.remove();
       window.URL.revokeObjectURL(url);
-    } catch (e: any) {
-      toast.error(`Erro ao tentar fazer o download`);
+    } catch (error: any) {
+      toast.error(`Erro ao tentar fazer o download ${error.response?.data.mensagem} ${error.status}`);
     }
   }
   async function deletarArquivo(nomeArquivo: string) {
@@ -54,7 +53,7 @@ export default function TabelaAtulizacoes({
       }
     } catch (error: any) {
       toast.error(
-        `Erro ao tentar deletar ${e.response?.data.mensagem} ${e.status}`,
+        `Erro ao tentar deletar ${error.response?.data.mensagem} ${error.status}`,
       );
     }
   }
