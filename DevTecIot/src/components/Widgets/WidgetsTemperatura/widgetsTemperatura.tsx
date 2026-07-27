@@ -58,11 +58,12 @@ export default function WidgetTemperatura({
       });
       console.log(r?.data);
       const newM = r?.data.map((item: any) => ({
-        x: new Date(item.dataCriacao.substring(0, 23)).getTime(),
+        x: new Date(item.dataCriacao.slice(0, 23)).getTime() + 21 * 60 * 60 * 1000,
         y: item.payload.dados.comando,
       }));
 
       setDadosTopco(newM);
+      console.log(newM);
     } catch (erro: any) {
       console.error(erro);
     }

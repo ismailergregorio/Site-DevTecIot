@@ -29,7 +29,7 @@ export default function GraficoWidget({ tema, dados = [] }: Props) {
       spacing: [0, 0, 0, 0],
     },
     time: {
-      useUTC: false,
+      timezone: "America/Sao_Paulo",
     },
 
     title: {

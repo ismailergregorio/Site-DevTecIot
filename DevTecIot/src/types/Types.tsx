@@ -3,7 +3,7 @@ import type { componetes } from "../components/Widgets/GaleriaWidgests/listaWidg
 
 export interface Mensagem {
   deviceId: string;
-  payload: { deviceId: string; topic: string; dados: object };
+  payload: { deviceId: string; topic: string; dados: any };
 }
 export interface WebSocketContextType {
   conectado: boolean;

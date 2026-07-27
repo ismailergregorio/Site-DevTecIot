@@ -7,7 +7,7 @@ import { WebSocketContext } from "../../context/WebSocket.tsx";
 import { useNavigate } from "react-router-dom";
 
 type Props = {
-    device: Dispositivo;
+    device: Dispositivo ;
 };
 
 

@@ -20,11 +20,11 @@ type valor = {
 };
 
 export default function GraficoParaCard({
-  deviceId,
+  deviceId="",
   mostraEnvioComando = false,
 }: {
   deviceId?: string;
-  mostraEnvioComando: boolean;
+  mostraEnvioComando?: boolean;
 }) {
   const ws = useContext(WebSocketContext);
 
