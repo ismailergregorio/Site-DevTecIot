@@ -1,0 +1,72 @@
+.conteiner-gauge {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  align-items: center;
+  container-type: inline-size;
+}
+.conteiner-gauge h2 {
+  width: 100%;
+  padding: 0px 10px;
+}
+
+.gauge {
+  width: 100%;
+  max-width: 150px;
+}
+
+.gauge-boby {
+  width: 100%;
+  height: 0;
+  padding-bottom: 50%;
+  background: rgb(201, 201, 211);
+  border-top-left-radius: 100% 200%;
+  border-top-right-radius: 100% 200%;
+  position: relative;
+  overflow: hidden;
+  /* position: relative; */
+}
+.pointer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: inherit;
+  height: 100%;
+  background: var(--cor-quinta);
+  transform-origin: center top;
+  transform: rotate(0.25turn);
+  transition: transform 0.8s ease-out;
+}
+.hover {
+  width: 75%;
+  height: 150%;
+  background: var(--cor-secundaria);
+  position: absolute;
+  border-radius: 50%;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 30px;
+}
+.hover{
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ color: var(--var-fonte-span-branco);
+}
+.valor-gauge {
+  font-size: 12cqi;
+}
+.icon-gauge {
+  margin-right: 2%;
+}
+.icon-gauge svg {
+  width: 12cqi;
+  height: 12cqi;
+}

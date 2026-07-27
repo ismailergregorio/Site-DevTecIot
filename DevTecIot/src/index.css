@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  --cor-primaria: #041c32;
+  --cor-secundaria: #093448;
+  --cor-terciaria: #0a4761;
+  --cor-quarto: #0e4b6b;
+  --cor-quinta: #166b99;
+  --cor-sexta: #00293c;
+  --cor-text-primaria: #e4e4e4;
+  --cor-text-secundaria: #bfbfbf;
+  --cor-text-terciari: #a3a3a3;
+  --cor-vermelho-primaria: #7b0000;
+  --cor-vermelho-secundaria: #452020;
+  --cor-vermelho-terciaria: #570000;
+  --cor-verde-primaria: #227000;
+  --cor-verde-secundaria: #20452a;
+  --cor-verde-terciaria: #1a5700;
+  --cor-fundo-black: #000000;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  background: #041c32;
+}
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cor-terciaria);
+  color: var(--cor-text-primaria);
+  border: none;
+  padding: 5px 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  gap: 5px;
+  font-size: 0.7rem;
+  padding: 8px 15px;
+} 
+button:hover {
+  background: var(--cor-quarto);
+}
+h1{
+  color: #e4e4e4;
+  font-size: 1rem;
+}
+h2{
+  color:  #bfbfbf;
+  font-size: 0.8rem;
+}
+h3{
+  color: #a3a3a3;
+  font-size: 0.5rem;
+}
+p{
+  color: var(--cor-text-secundaria);
+  font-size: 0.7rem;
+}
+
+.desativado {
+  color: var(--cor-vermelho-secundaria);
+  pointer-events: none;
+}
+.desativadoAtivo {
+  color: var(--cor-vermelho-primaria);
+}
+.ativado {
+  color: var(--cor-verde-secundaria);
+  pointer-events: none;
+}
+.ativadoAtivo {
+  color: var(--cor-verde-primaria);
+}
+
+.button-desativado {
+  background: var(--cor-vermelho-secundaria);
+  pointer-events: none;
+}
+.button-desativadoAtivo {
+  background: var(--cor-vermelho-terciaria);
+}
+.button-desativadoAtivo:hover {
+  background: var(--cor-vermelho-secundaria);
+}
+
+
+.button-ativado {
+  background: var(--cor-verde-secundaria);
+  pointer-events: none;
+}
+.button-ativadoAtivo {
+  background: var(--cor-verde-terciaria);
+}
+.button-ativadoAtivo:hover {
+  background: var(--cor-verde-secundaria);
+}
+
+/* Estilo para o overlay dos modais usados na aplicação */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* fundo escuro transparente */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding-top: 10px;
+}
+
+/* Estilo para o card de configuração da pagina de Gerenciamento do dispositivo */
+.componente-configuracao {
+  display: flex;
+  flex-direction: column;
+  background: var(--cor-secundaria);
+  border-radius: 10px;
+  padding: 10px;
+  border-left: 4px solid  #166b99;
+  margin-bottom: 5px;
+}
+
+.span-info{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cor-text-terciari);
+}

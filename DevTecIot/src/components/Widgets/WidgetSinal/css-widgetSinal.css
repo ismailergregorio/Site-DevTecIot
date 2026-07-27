@@ -1,0 +1,59 @@
+.c-sinal {
+  display: flex;
+  align-items: top;
+  justify-content: start;
+  flex-wrap: wrap;
+  height: 40%;
+  width: 100%;
+  padding: 1% 5%;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.i-con-s {
+  height: 100%;
+  padding: 1%;
+  margin-right: 2%;
+}
+.icom-sinal {
+  color: var(--var-widget-verde);
+  background: color-mix(in srgb, var(--var-widget-verde) 15%, transparent);
+  border-radius: 50%;
+  padding: 5px;
+  border: 2px solid var(--var-widget-verde);
+  box-shadow:
+    0 0 1px var(--var-widget-verde),
+    0 0 2px var(--var-widget-verde),
+    0 0 5px var(--var-widget-verde);
+  width: 100%;
+  height: 100%;
+}
+.v-sinal {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  width: max-content;
+  height: 100%;
+  overflow: hidden;
+  padding-left: 10px;
+}
+
+.v-sinal-valor {
+  font-size: 9.5cqi;
+}
+.v-sinal-id {
+  font-size: 5cqi;
+  color: var(--var-widget-azul);
+}
+.c-master-sinal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50%;
+  color: var(--var-widget-verde);
+}
+.mos-sinal {
+  height: 100%;
+  width: 100%;
+}

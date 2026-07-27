@@ -1,0 +1,62 @@
+.card-dispositivo {
+  background-color: var(--cor-secundaria);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: calc(100% / 3 - 5px);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  min-width: 250px;
+  gap: 5px;
+  min-height: 120px;
+  max-height: 150px;
+}
+
+.card-dispositivo p {
+  color: var(--cor-text-secundaria);
+  font-size: 0.6rem;
+}
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30%;
+  padding-bottom: 5px;
+}
+.card-footer {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 5px;
+}
+.card-dispositivo:hover {
+  background: var(--cor-sexta);
+}
+.containe-logs {
+  width: 65%;
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .card-dispositivo {
+    width: calc(100% / 2 - 5px);
+  }
+}
+
+/* Celulares médios */
+@media (max-width: 768px) {
+  .card-dispositivo {
+    width: calc(100% / 2 - 5px);
+  }
+  
+}
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+  .card-dispositivo {
+    width: 100%;
+  }
+}

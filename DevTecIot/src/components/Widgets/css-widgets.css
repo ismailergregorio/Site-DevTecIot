@@ -1,0 +1,65 @@
+#root {
+  --var-widget-verde: #2dd05c;
+  --var-widget-vermelho: #d02d2d;
+  --var-widget-none: #353535;
+  --var-widget-roxo: #a855f7;
+  --var-widget-amarelo: #ebbc19;
+  --var-widget-azul: #2d91f4;
+
+  --var-widget-button-verde: #308f46;
+  --var-widget-button-verde-hove: #1c5529;
+  --var-widget-button-azul: #184bb9;
+  --var-widget-button-vermelho: #bb312b;
+  --var-widget-button-vermelho-hove: #681b17;
+
+  --var-fonte-span-branco: #c5c5c5;
+}
+
+.opc {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.w-buttom {
+  font-size: 0.9rem;
+  padding: 10px 30px;
+}
+.b-on {
+  background: var(--var-widget-button-verde);
+}
+.b-on:hover {
+  background: var(--var-widget-button-verde-hove);
+}
+
+.b-off {
+  background: var(--var-widget-button-vermelho);
+}
+.b-off:hover {
+  background: var(--var-widget-button-vermelho-hove);
+}
+
+.v-status-conect {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5.5cqi;
+  color: var(--var-fonte-span-branco);
+}
+.status-online {
+  color: var(--var-widget-button-verde);
+  fill: currentColor;
+}
+.status-offline {
+  color: var(--var-widget-button-vermelho);
+  fill: currentColor;
+}
+.t-on {
+  color: var(--var-widget-button-verde);
+}
+.t-off {
+  color: var(--var-widget-button-vermelho);
+}
+.t-status {
+  font-size: 0.4rem;
+  color: var(--var-fonte-span-branco);
+}

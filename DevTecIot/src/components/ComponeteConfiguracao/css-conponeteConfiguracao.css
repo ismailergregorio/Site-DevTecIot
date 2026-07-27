@@ -1,0 +1,24 @@
+.componente-configuracao {
+  display: flex;
+  flex-direction: column;
+  background: var(--cor-secundaria);
+  border-radius: 10px;
+  padding: 10px;
+  border-left: 4px solid  #166b99;
+  margin-bottom: 5px;
+}
+
+.componente-configuracao ul {
+  list-style: none;
+}
+
+.lista-configuracao{
+  margin-bottom: 5px;
+  font-size: 0.7rem;
+  color: var(--cor-text-secundaria);
+  padding-left: 10px;
+}
+.lista-titulo{
+  font-size: 0.8rem;
+  color: var(--cor-text-primaria);
+}

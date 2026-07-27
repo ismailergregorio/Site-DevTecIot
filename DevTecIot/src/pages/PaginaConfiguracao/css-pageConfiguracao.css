@@ -1,0 +1,136 @@
+.config-header{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    background: var(--cor-sexta);  
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.h-config{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--cor-text-terciari);
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+/* config tabela */
+
+.Lista-dashbord {
+  width: 100%;
+  background: var(--cor-secundaria);
+  border-radius: 10px;
+  padding: 15px;
+  border-left: 4px solid var(--cor-quinta);
+  box-sizing: border-box;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Barra de rolagem */
+.Lista-dashbord::-webkit-scrollbar {
+  height: 8px;
+}
+
+.Lista-dashbord::-webkit-scrollbar-thumb {
+  background: var(--cor-quinta);
+  border-radius: 10px;
+}
+
+.Lista-dashbord::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.Lista-dashbord table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+.Lista-dashbord thead {
+  background: var(--cor-terciaria);
+}
+
+.Lista-dashbord th {
+  padding: 12px;
+  text-align: left;
+  color: var(--cor-text-secundaria);
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--cor-quinta);
+}
+
+.Lista-dashbord td {
+  padding: 12px;
+  color: var(--cor-text-primaria);
+  border-bottom: 1px solid var(--cor-terciaria);
+  white-space: nowrap;
+}
+
+/* Zebra */
+.Lista-dashbord tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Hover */
+.Lista-dashbord tbody tr:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.acoes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.acoes button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.acoes button:hover {
+  transform: translateY(-2px);
+}
+
+/* Centraliza primeira e última coluna */
+.Lista-dashbord th:first-child,
+.Lista-dashbord td:first-child,
+.Lista-dashbord th:last-child,
+.Lista-dashbord td:last-child {
+  text-align: center;
+}
+
+.modal-dashbord{
+
+}
+.modal-dashbord h1{
+  margin-bottom: 15px;
+}
+.form-dashbord{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.form-dashbord label{
+  color: var(--cor-text-secundaria);
+  font-size: 0.9rem;
+}
+.form-dashbord input{
+  padding: 5px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.button-modal{
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.button-dash{
+  width: 20%;
+}

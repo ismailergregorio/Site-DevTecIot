@@ -1,0 +1,98 @@
+.w{
+  display: flex;
+  width: 100% !important;
+  height: 100% !important;
+  flex-direction: column;
+  container-type: inline-size;
+}
+.w-info {
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: center;
+  height: 70%;
+}
+.e-icon{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  /* width:20% !important; */
+  height:50% !important;
+  border-radius: 50%;
+  border: 2px solid #353535;
+  box-shadow:
+    0 0 1px #353535,
+    0 0 2px #353535,
+    0 0 5px #353535;
+}
+.f-statusM{
+  font-size: 6cqi;
+}
+.f-status{
+  font-size: 4cqi;
+}
+.wicon{
+  width: 100% !important;
+  height: 100% !important;
+}
+.c-buttons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 20%;
+  gap: 4%;
+}
+.w-buttom{
+  height: 80%;
+  width: 45%;
+  border-radius: 5px;
+  font-size: 6cqi;
+}
+.on {
+  border: 2px solid #2dd05c;
+  box-shadow:
+    0 0 1px #2dd05c,
+    0 0 2px #2dd05c,
+    0 0 5px #2dd05c;
+}
+
+.off {
+  border: 2px solid #d02d2d;
+  box-shadow:
+    0 0 1px #d02d2d,
+    0 0 2px #d02d2d,
+    0 0 5px #d02d2d;
+}
+
+.wicon {
+  color: #353535;
+}
+
+.i-on {
+  color: #2dd05c;
+}
+
+.i-off {
+  color: #d02d2d;
+}
+
+.f-statusM,
+.f-status {
+  color: var(--var-widget-none);
+}
+
+.f-statusM {
+  font-size: clamp(12px, 4vw, 24px);
+}
+.f-status {
+  font-size: clamp(10px, 1vw, 48px);
+}
+.f-on {
+  color: var(--var-widget-verde);
+}
+
+.f-off {
+  color: var(--var-widget-vermelho);
+}

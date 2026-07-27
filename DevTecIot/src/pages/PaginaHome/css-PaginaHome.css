@@ -1,0 +1,81 @@
+.mainHome {
+  display: flex;
+  width: 100%;
+  gap: 5px;
+  overflow: hidden;
+}
+.mainHomeDevices {
+  width: 60%;
+}
+.logsHome {
+  width: 40%;
+}
+.tabelaHome {
+  margin-top: 5px;
+}
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.cardsHome {
+  display: flex;
+  width: 100%;
+  gap: 5px;
+}
+.medidor-home {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--cor-secundaria);
+  border-radius: 10px;
+  border-left: 4px solid #166b99;
+  padding: 5px 2px;
+}
+.m {
+  width: 100%;
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .mainHome {
+    flex-wrap: wrap;
+  }
+  .mainHomeDevices {
+    width: 100%;
+  }
+  .logsHome {
+    width: 100%;
+  }
+}
+
+/* Celulares médios */
+@media (max-width: 768px) {
+  .mainHome {
+    flex-wrap: wrap;
+  }
+  .mainHomeDevices {
+    width: 100%;
+  }
+  .logsHome {
+    width: 100%;
+  }
+}
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+  .mainHome {
+    flex-wrap: wrap;
+  }
+  .cardsHome{
+    flex-wrap: wrap;
+  }
+  .medidor-home{
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .cards {
+    width: 100%;
+  }
+}

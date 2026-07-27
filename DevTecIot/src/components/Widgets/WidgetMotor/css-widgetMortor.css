@@ -1,0 +1,40 @@
+.c-motor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 90%;
+  width: 100%;
+  container-type: inline-size;
+}
+
+.m-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70%;
+  padding: 2%;
+}
+.icom-m {
+  height: 100%;
+  width: 100%;
+  fill: var(--var-widget-vermelho);
+  margin: 0;
+  padding: 0;
+}
+.m-valor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 20%;
+  width: 100%;
+}
+.b-moto {
+  height: 100%;
+  width: 80%;
+}
+.v-status {
+  font-size: 10.5cqi;
+  color: var(--var-fonte-span-branco);
+}

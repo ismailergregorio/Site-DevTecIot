@@ -1,0 +1,92 @@
+.usuarios-cadastrados {
+  width: 100%;
+  background: var(--cor-secundaria);
+  border-radius: 10px;
+  padding: 15px;
+  border-left: 4px solid var(--cor-quinta);
+  box-sizing: border-box;
+}
+
+/* Container responsável pelo scroll */
+.tabela-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Barra de rolagem */
+.tabela-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.tabela-scroll::-webkit-scrollbar-thumb {
+  background: var(--cor-quinta);
+  border-radius: 10px;
+}
+
+.tabela-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.usuarios-cadastrados table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+.usuarios-cadastrados thead {
+  background: var(--cor-terciaria);
+}
+
+.usuarios-cadastrados th {
+  padding: 12px;
+  text-align: left;
+  color: var(--cor-text-secundaria);
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--cor-quinta);
+}
+
+.usuarios-cadastrados td {
+  padding: 12px;
+  color: var(--cor-text-primaria);
+  border-bottom: 1px solid var(--cor-terciaria);
+  white-space: nowrap;
+}
+
+/* Zebra */
+.usuarios-cadastrados tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Hover */
+.usuarios-cadastrados tbody tr:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.acoes button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.acoes button:hover {
+  transform: translateY(-2px);
+}
+
+/* Centraliza algumas colunas */
+.usuarios-cadastrados th:first-child,
+.usuarios-cadastrados td:first-child,
+.usuarios-cadastrados th:last-child,
+.usuarios-cadastrados td:last-child {
+  text-align: center;
+}

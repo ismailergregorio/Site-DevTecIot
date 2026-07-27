@@ -1,0 +1,123 @@
+.comand {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.enviaComando {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  background: var(--cor-secundaria);
+  border-radius: 10px;
+  padding: 12px;
+  border-left: 4px solid var(--cor-quinta);
+  margin-bottom: 5px;
+}
+
+.enviaComando label {
+  color: var(--cor-text-secundaria);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.enviaComando-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.enviaComando input {
+  flex: 1;
+
+  background: var(--cor-primaria);
+  color: var(--cor-text-primaria);
+
+  border: 1px solid var(--cor-terciaria);
+  border-radius: 8px;
+
+  padding: 10px 12px;
+  outline: none;
+
+  font-size: 0.8rem;
+
+  transition: all 0.2s ease;
+}
+
+.enviaComando input::placeholder {
+  color: var(--cor-text-terciari);
+}
+
+.enviaComando input:focus {
+  border-color: var(--cor-quinta);
+  box-shadow: 0 0 0 2px rgba(22, 107, 153, 0.25);
+}
+
+.enviaComando button {
+  min-width: 90px;
+  height: 38px;
+
+  background: var(--cor-quinta);
+  color: var(--cor-text-primaria);
+
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.enviaComando button:hover {
+  background: var(--cor-terciaria);
+}
+
+.enviaComando button:active {
+  transform: scale(0.98);
+}
+
+.card-grafico {
+  display: flex;
+  flex-direction: column;
+  background: var(--cor-fundo-black);
+  width: 100%;
+  height: 100%;
+  max-height: 350px;
+  border-radius: 8px;
+}
+
+.header-grafico {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--cor-text-secundaria);
+}
+
+.header-grafico h4 {
+  color: var(--cor-text-terciari);
+  font-size: 0.4rem;
+  margin-bottom: 0px;
+  padding-left: 9px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  height: 15px;
+  gap: 2px;
+  padding-right: 9px;
+}
+
+.icon {
+  width: 12px;
+  height: 12px;
+}
+
+.logs-c {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: 2px 5px;
+  overflow-y: auto;
+}

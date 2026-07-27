@@ -1,0 +1,26 @@
+.grid-usuarios {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.grid-usuarios input,
+.grid-usuarios select {
+  background: var(--cor-primaria);
+
+  border: 1px solid var(--cor-terciaria);
+
+  border-radius: 10px;
+
+  color: var(--cor-text-primaria);
+
+  padding: 10px;
+}
+
+.grid-usuarios input:focus,
+.grid-usuarios select:focus {
+  outline: none;
+
+  border-color: var(--cor-quinta);
+}

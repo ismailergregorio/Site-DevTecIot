@@ -1,0 +1,100 @@
+/* CONTAINER COM SCROLL RESPONSIVO */
+.tabela-container-horizontal {
+  /* width: 250px; */
+  width: 100%;
+  /* max-width: 100%; */
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: var(--cor-secundaria);
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+/* TABELA BASE */
+.tabela-arquivos {
+  width: 100%;
+  min-width: 700px; /* 🔥 garante scroll em telas pequenas */
+  border-collapse: collapse;
+  font-size: 0.7rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* CABEÇALHO */
+.tabela-arquivos thead {
+  background: linear-gradient(90deg, var(--cor-terciaria), var(--cor-quarto));
+}
+
+.tabela-arquivos th {
+  color: var(--cor-text-primaria);
+  text-align: left;
+  padding: 8px 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  white-space: nowrap; /* evita quebra */
+}
+
+/* LINHAS */
+.tabela-arquivos td {
+  padding: 5px 10px;
+  color: var(--cor-text-secundaria);
+  border-bottom: 1px solid var(--cor-quarto);
+  white-space: nowrap; /* evita quebra de conteúdo */
+}
+
+/* HOVER */
+.tabela-arquivos tbody tr {
+  transition: background 0.2s ease;
+}
+
+.tabela-arquivos tbody tr:hover {
+  background: var(--cor-quarto);
+}
+
+/* ZEBRA STRIPES */
+.tabela-arquivos tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* ÚLTIMA LINHA */
+.tabela-arquivos tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* LINK DOWNLOAD */
+.link-download {
+  color: var(--cor-quinta);
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.link-download:hover {
+  text-decoration: underline;
+  color: var(--cor-text-primaria);
+}
+
+/* BOTÃO EXCLUIR */
+.btn-excluir {
+  background: var(--cor-vermelho-secundaria);
+  color: var(--cor-text-primaria);
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.6rem;
+}
+
+/* SCROLL BAR (opcional) */
+.tabela-container-horizontal::-webkit-scrollbar {
+  height: 6px;
+}
+
+.tabela-container-horizontal::-webkit-scrollbar-thumb {
+  background: var(--cor-quarto);
+  border-radius: 10px;
+}
+
+.tabela-container-horizontal::-webkit-scrollbar-track {
+  background: transparent;
+}

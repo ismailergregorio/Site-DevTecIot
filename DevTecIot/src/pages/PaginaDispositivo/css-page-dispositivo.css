@@ -1,0 +1,33 @@
+.add-dispositivo{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 10px;
+    border-bottom: 1px solid var(--cor-secundaria);
+    margin-bottom: 10px;
+}
+.add-dispositivo h2{
+    color: var(--cor-text-secundaria);
+}
+.dispositivo-list{
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:start;
+    margin: 10px;
+    gap: 5px;
+
+}
+
+.dispositivo-nao-adicionado{
+    display:flex;
+    /* align-items:center; */
+    justify-content:start;
+    height: auto;
+    border: 1px solid var(--cor-secundaria);
+    border-radius: 8px;
+    margin: 10px;
+    padding: 10px;
+    gap: 5px;
+}

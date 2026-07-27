@@ -1,0 +1,42 @@
+.c-door {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+}
+.v-door {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 90%;
+  gap: 2%;
+}
+.c-icon-door {
+  display: flex;
+  align-items:center;
+  justify-content:flex-start;
+  width: 40%;
+  height: 100%;
+  padding: 2%;
+}
+.icon-door-open{
+ fill: var(--var-widget-verde);
+}
+.icon-door-close{
+ fill: var(--var-widget-vermelho);
+}
+.t-estado{
+  font-size: 10cqi;
+  color: var(--var-widget-verde);
+}
+.offDoor{
+  color: var(--var-widget-vermelho);
+}
+.onDoor{
+  color: var(--var-widget-verde);
+}
+
