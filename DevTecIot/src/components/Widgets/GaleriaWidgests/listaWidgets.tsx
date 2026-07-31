@@ -6,6 +6,8 @@ import WidgetMotor from "../WidgetMotor/widgetMotor";
 import WidgetConsumo from "../WidgetsConsumo/widgetsConsumo";
 import WidgetSinal from "../WidgetSinal/widgetSinal";
 import WidgetSlider from "../WidgetSlide/widgetSlide";
+import WidgetPrevisaoMax from "../WidgetsPrevisaoTempo/WidgetPrevisaoMax/WidgetPrevisaoMax";
+import WidgetPrevisaoMin from "../WidgetsPrevisaoTempo/WidgetPrevisaoMin/WidgetPrevisaoMin";
 import WidgetTemperatura from "../WidgetsTemperatura/widgetsTemperatura";
 import WidgetUmidade from "../WidgetsUmidade/widgetsUmidade";
 
@@ -18,7 +20,9 @@ export const componetes:any = {
   WidgetMotor: WidgetMotor,
   WidgetSlider: WidgetSlider,
   WidgetDoor: WidgetDoor,
-  WidgetCaixaDeAgua:WidgetCaixaDeAgua
+  WidgetCaixaDeAgua:WidgetCaixaDeAgua,
+  WidgetPrevisaoMax:WidgetPrevisaoMax,
+  WidgetPrevisaoMin:WidgetPrevisaoMin
 };
 
 export const ListaWidget: DadosWidgets[] = [
@@ -106,6 +110,26 @@ export const ListaWidget: DadosWidgets[] = [
   {
     tipo: "WidgetCaixaDeAgua",
     nome: "Widget Caixa De Agua",
+    listaComandos: [
+      { nome: "topcoStatus", valor: " " },
+      { nome: "topcoComando", valor: " " },
+    ],
+    posicoes: { id: "2", x: "0", y: "0", w: "2", h: "6" },
+    preview: true,
+  },
+    {
+    tipo: "WidgetPrevisaoMax",
+    nome: "Widget Previsao Max",
+    listaComandos: [
+      { nome: "topcoStatus", valor: " " },
+      { nome: "topcoComando", valor: " " },
+    ],
+    posicoes: { id: "2", x: "0", y: "0", w: "2", h: "6" },
+    preview: true,
+  },
+    {
+    tipo: "WidgetPrevisaoMin",
+    nome: "Widget Previsao Min",
     listaComandos: [
       { nome: "topcoStatus", valor: " " },
       { nome: "topcoComando", valor: " " },

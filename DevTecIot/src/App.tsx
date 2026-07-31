@@ -16,7 +16,14 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/login" element={<Login />} />
-        <Route path="/dashbord" element={<PaginaDashbord />} />
+        <Route
+          path="/dashbord"
+          element={
+            <PrivateRouter>
+              <PaginaDashbord />
+            </PrivateRouter>
+          }
+        />
         <Route
           path="/recuperar"
           element={
