@@ -1,67 +1,17 @@
 .conteiner-max-previsa {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   height: 100%;
   width: 100%;
   container-type: inline-size;
+  gap: 1%;
 }
 .previsao-geral {
   display: flex;
   flex-direction: column;
-  height: 60%;
+  height: 50%;
   width: 100%;
-}
-.previsao-tem {
-  display: flex;
-  flex-direction: row;
-  height: 60%;
-  width: 100%;
-}
-.icon-prev {
-  display: flex;
-  justify-content: center;
-  align-items: start;
-  width: 40%;
-  height: 100%;
-}
-.valor-prev {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-
-  width: 40%;
-  height: 100%;
-}
-.valor-max-min {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-
-  width: 20%;
-  height: 100%;
-}
-
-.icon-prev img {
-  width: 100%;
-  height: 100%;
-}
-
-.prev-temp {
-  margin: 0;
-  font-size: 15cqi;
-}
-.prev-temp-decription {
-  margin: 0;
-  font-size: 4cqi;
-}
-
-.prev-temp-max {
-  font-size: 4cqi;
-}
-
-.prev-temp-min {
-  font-size: 4cqi;
+  background-color: var(--cor-primaria);
+  border-radius: 15px;
 }

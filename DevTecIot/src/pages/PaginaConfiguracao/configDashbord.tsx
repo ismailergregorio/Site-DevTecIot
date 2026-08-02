@@ -141,7 +141,9 @@ export default function ConfiguracaoDashbord() {
                 </tr>
               ))
             ) : (
-              <h1 className="span-info">Sem dashbord</h1>
+              <td colSpan={4} className="span-info">
+                Sem dashbord
+              </td>
             )}
           </tbody>
         </table>

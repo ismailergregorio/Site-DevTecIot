@@ -107,9 +107,9 @@ export interface UserMaster {
 }
 type TipoWidget = keyof typeof componetes;
 
-export interface Topico{
-  nome:string
-  valor:string
+export interface Topico {
+  nome: string;
+  valor: string;
 }
 export interface DadosWidgets {
   tipo: TipoWidget;
@@ -138,7 +138,7 @@ export interface Widget {
   w: string;
   h: string;
   ordem: string;
-  device:Dispositivo[]
+  device: Dispositivo[];
   topicos: Topico[];
 }
 
@@ -149,4 +149,52 @@ export interface Dashboard {
   widgets: Widget[];
   dataDeCriacao: Date;
   dataDeAtulizacao: Date;
+}
+
+export interface KeyApi {
+  name:string;
+  key:string;
+  status:boolean;
+  deviceId:string;
+}
+
+export interface WeatherBasic {
+  cidade: string;
+  descricao: string;
+  icone: string;
+  latitude: number;
+  longitude: number;
+  sensacaoTermica: number;
+  temperatura: number;
+  temperaturaMaxima: number;
+  temperaturaMinima: number;
+  ultimaAtualizacao: string;
+  umidade: number;
+  unidade: string;
+  velocidadeVento: number;
+}
+
+export interface PrevisaoClima {
+  data: string;
+  temperaturaMinima: number;
+  temperaturaMaxima: number;
+  descricao: string;
+  icone: string;
+}
+
+export interface WeatherMax {
+  cidade: string;
+  latitude: number;
+  longitude: number;
+  temperatura: number;
+  temperaturaMinima: number;
+  temperaturaMaxima: number;
+  sensacaoTermica: number;
+  umidade: number;
+  velocidadeVento: number;
+  unidade: string;
+  descricao: string;
+  icone: string;
+  ultimaAtualizacao: string;
+  previsao: PrevisaoClima[];
 }
