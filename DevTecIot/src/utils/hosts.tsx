@@ -1,4 +1,4 @@
-const base = "devteciot.com"
+const base = "api.devteciot.com"
 const protocol = "https"
 
 export const apiURL = `${protocol}://${base}`;
