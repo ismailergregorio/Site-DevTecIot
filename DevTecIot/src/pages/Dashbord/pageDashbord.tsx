@@ -1,9 +1,5 @@
 import Layout from "../../components/Layout/Layout";
-import {
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import { useEffect, useRef, useState } from "react";
 import { GridStack } from "gridstack";
 
 import "gridstack/dist/gridstack.min.css";
@@ -12,11 +8,10 @@ import { Settings, X } from "lucide-react";
 import type { Dashboard } from "../../types/Types";
 import api from "../../Services/Api";
 import { toast } from "react-toastify";
-import {
-  componetes,
-} from "../../components/Widgets/GaleriaWidgests/listaWidgets";
+import { componetes } from "../../components/Widgets/GaleriaWidgests/listaWidgets";
 
 export default function PaginaDashbord() {
+  const [loading, setLoading] = useState(true);
   const [dashbords, setDashbords] = useState<Dashboard[]>([]);
   const [selectedDashbord, setSelectedDashbord] = useState<Dashboard>();
 
@@ -33,9 +28,13 @@ export default function PaginaDashbord() {
       if (response.data.length > 0) {
         setSelectedDashbord(response.data[0]);
       }
-    } catch (e:any) {
+    } catch (e: any) {
       console.error(e);
-      toast.error(`Erro ao buscar dashboards ${e.response?.data.mensagem} ${e.status}.`);
+      toast.error(
+        `Erro ao buscar dashboards ${e.response?.data.mensagem} ${e.status}.`,
+      );
+    } finally {
+      setLoading(false);
     }
   }
 
@@ -124,20 +123,21 @@ export default function PaginaDashbord() {
         </select>
 
         <div className="button-dashbord">
-          <button className={`btn-dashbord ${!editar&&"button-desativadoAtivo"}`} onClick={() => setEditar(!editar)}>
+          <button
+            className={`btn-dashbord ${!editar && "button-desativadoAtivo"}`}
+            onClick={() => setEditar(!editar)}
+          >
             {editar ? <Settings size="1rem" /> : <X size="1rem" />}
             {editar ? "Editar" : "Cancelar"}
           </button>
         </div>
       </div>
-
+      
       <h2>Dashboard: {selectedDashbord?.nome}</h2>
 
       <div className="grid-stack" ref={gridRef}>
         {selectedDashbord?.widgets.map((w) => {
           const Componete = componetes[w.tipo];
-          console.log(w);
-
           return (
             <div
               key={w.id}
@@ -149,7 +149,12 @@ export default function PaginaDashbord() {
               gs-h={String(w.h)}
             >
               <div className="grid-stack-item-content">
-                <Componete preview={false} topcos={w.topicos} dadosDevice={w.device} nome={w.titulo}/>
+                <Componete
+                  preview={false}
+                  topcos={w.topicos}
+                  dadosDevice={w.device}
+                  nome={w.titulo}
+                />
               </div>
             </div>
           );

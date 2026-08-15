@@ -5,8 +5,10 @@ import ConteinerWidgets from "../../ConteinerWidgets/conteinerWidget";
 import { useEffect, useState } from "react";
 import api from "../../../../Services/Api";
 import type { WeatherMax } from "../../../../types/Types";
+import { getWeatherIcon } from "../../../../Services/getIcomPrevisao";
 
 export default function WidgetPrevisaoMax() {
+  const [loading, setLoading] = useState(true);
   const [latitude, setLatitude] = useState<number>();
   const [longitude, setLongitude] = useState<number>();
 
@@ -54,6 +56,8 @@ export default function WidgetPrevisaoMax() {
         alert(
           `Erro ao buscar previsão do tempo. Por favor, tente novamente.${e.response?.data.mensagem} ${e.status}`,
         );
+      } finally {
+        setLoading(false);
       }
     }
   }
@@ -65,56 +69,79 @@ export default function WidgetPrevisaoMax() {
   return (
     <ConteinerWidgets titulo="TestePrevisãoMax" id="1" preview={false}>
       <div className="conteiner-max-previsa">
-        <div className="previsao-geral">
-          <div className="previsao-tem">
-            <div className="icon-prev">
-              <img src={weatherIcons[0]} alt="icon-previsao do tempo" />
-            </div>
-            <div className="valor-prev">
-              <span className="prev-temp">{weatherData?.temperatura.toFixed(1)}°C</span>
-              <span className="prev-temp-decription">
-                {weatherData?.descricao}
-              </span>
-            </div>
-            <div className="valor-max-min">
-              <span className="prev-temp-max">
-                Max:{weatherData?.temperaturaMaxima.toFixed(1)}°C
-              </span>
-              <span className="prev-temp-min">
-                Min:{weatherData?.temperaturaMinima.toFixed(1)}°C
-              </span>
+        {loading ? (
+          <div className="weather-loading">
+            <div className="weather-loading-icon"></div>
+
+            <div className="weather-loading-info">
+              <div className="skeleton skeleton-temp"></div>
+              <div className="skeleton skeleton-description"></div>
+              <div className="skeleton skeleton-minmax"></div>
             </div>
           </div>
-          <div className="previsao-umi-vent">
-            <div className="icon-unid">
-              <img src={weatherIcons[35]} alt="icon umidade" />
-              <span>{weatherData?.umidade}%</span>
-            </div>
-            <div className="icon-vent">
-              <img src={weatherIcons[36]} alt="icon vento" />
-              <span>{weatherData?.velocidadeVento}km/h</span>
-            </div>
-          </div>
-        </div>
-        <div className="previsao-semanal">
-          {weatherData?.previsao.map((p, index) => (
-            <div key={index} className="prev-semanal">
-              <div className="date-valor">
-                <span className="day">{obterDiaSemana(p.data)}</span>
-                <span className="day-nuber">{formatarDiaMes(p.data)}</span>
+        ) : (
+          <>
+            <div className="previsao-geral">
+              <div className="previsao-tem">
+                <div className="icon-prev">
+                  <img
+                    src={getWeatherIcon(weatherData?.icone)}
+                    alt="icon-previsao do tempo"
+                  />
+                </div>
+                <div className="valor-prev">
+                  <span className="prev-temp">
+                    {weatherData?.temperatura.toFixed(1)}°C
+                  </span>
+                  <span className="prev-temp-decription">
+                    {weatherData?.descricao}
+                  </span>
+                </div>
+                <div className="valor-max-min">
+                  <span className="prev-temp-max">
+                    Max:{weatherData?.temperaturaMaxima.toFixed(1)}°C
+                  </span>
+                  <span className="prev-temp-min">
+                    Min:{weatherData?.temperaturaMinima.toFixed(1)}°C
+                  </span>
+                </div>
               </div>
-              <img src={weatherIcons[1]} alt="icon previsão" />
-              <div className="value-temp">
-                <span className="prev-semanal-value">
-                  {p.temperaturaMaxima.toFixed(1)}°C
-                </span>
-                <span className="prev-semanal-value">
-                  {p.temperaturaMinima.toFixed(1)}°C
-                </span>
+              <div className="previsao-umi-vent">
+                <div className="icon-unid">
+                  <img src={weatherIcons[35]} alt="icon umidade" />
+                  <span>{weatherData?.umidade}%</span>
+                </div>
+                <div className="icon-vent">
+                  <img src={weatherIcons[36]} alt="icon vento" />
+                  <span>{weatherData?.velocidadeVento.toFixed(2)}km/h</span>
+                </div>
               </div>
+              <span className="vl-cidade">Cidade:{weatherData?.cidade}</span>
             </div>
-          ))}
-        </div>
+            <div className="previsao-semanal">
+              {weatherData?.previsao.map((p, index) => (
+                <div key={index} className="prev-semanal">
+                  <div className="date-valor">
+                    <span className="day">{obterDiaSemana(p.data)}</span>
+                    <span className="day-nuber">{formatarDiaMes(p.data)}</span>
+                  </div>
+                  <img
+                    src={getWeatherIcon(weatherData?.icone)}
+                    alt="icon previsão"
+                  />
+                  <div className="value-temp">
+                    <span className="prev-semanal-value">
+                      {p.temperaturaMaxima.toFixed(1)}°C
+                    </span>
+                    <span className="prev-semanal-value">
+                      {p.temperaturaMinima.toFixed(1)}°C
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </>
+        )}
       </div>
     </ConteinerWidgets>
   );
