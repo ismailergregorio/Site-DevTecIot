@@ -1,11 +1,21 @@
-import Sun from "../assets/icones-previsao-tempo/sol.PNG";
-import Nuvem from "../assets/icones-previsao-tempo/nuvem.PNG";
-import Umid from "../assets/icones-previsao-tempo/Icom Umid.png"
-import Vent from "../assets/icones-previsao-tempo/Icom Vent.png"
+import Sun from "../assets/icones-previsao-tempo/2.png";
+import Nuvem from "../assets/icones-previsao-tempo/6.png";
+
+import Umid from "../assets/icones-previsao-tempo/24.png";
+import Vent from "../assets/icones-previsao-tempo/16.png";
 
 export const weatherIcons: Record<number, string> = {
+
+  // Sol
   0: Sun,
+
+  // Nuvem
   1: Nuvem,
-  35:Umid,
-  36:Vent
+
+  // Umidade / temperatura
+  35: Umid,
+
+  // Vento
+  36: Vent
+
 };
